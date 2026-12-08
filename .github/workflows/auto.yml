@@ -2,8 +2,7 @@ name: Auto Pluto Update
 
 on:
   schedule:
-    - cron: '0 4 * * *'
-      timezone: 'America/Chicago'
+    - cron: '0 2 * * *'
   workflow_dispatch:
 
 jobs:
